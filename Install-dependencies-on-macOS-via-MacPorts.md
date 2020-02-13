@@ -1,5 +1,3 @@
-### macOS with MacPorts
-
 For macOS with [MacPorts](https://www.macports.org/) installed, you can install the dependencies with:
 
     # Install necessary dependencies
