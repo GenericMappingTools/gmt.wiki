@@ -1,5 +1,3 @@
-### FreeBSD
-
 For FreeBSD, there are prepackaged development binaries available.
 Install the gmt dependencies with:
 
