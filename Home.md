@@ -7,6 +7,7 @@
 - [FreeBSD](https://github.com/GenericMappingTools/gmt/wiki/Install-dependencies-on-FreeBSD)
 - [macOS with Homebrew](https://github.com/GenericMappingTools/gmt/wiki/Install-dependencies-on-macOS-via-Homebrew)
 - [macOS with MacPorts](https://github.com/GenericMappingTools/gmt/wiki/Install-dependencies-on-macOS-via-MacPorts)
+- [Windows via vcpkg](https://github.com/GenericMappingTools/gmt/wiki/Install-dependencies-on-Windows-via-vcpkg)
 
 ### Link for GMT4 releases
 
