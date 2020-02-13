@@ -1,5 +1,3 @@
-Welcome to the gmt wiki!
-
 ## How to install GMT dependencies
 
 - [Ubuntu/Debian](https://github.com/GenericMappingTools/gmt/wiki/Install-dependencies-on-Ubuntu-or-Debian)
