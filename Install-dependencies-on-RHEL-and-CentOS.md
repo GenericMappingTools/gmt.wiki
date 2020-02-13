@@ -1,5 +1,3 @@
-### RHEL/CentOS
-
 For RHEL and CentOS, GMT's dependencies are available from Extra Packages for Enterprise Linux.
 You can add this repository by telling yum:
 
