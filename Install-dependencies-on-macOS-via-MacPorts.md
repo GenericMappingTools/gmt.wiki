@@ -1,6 +1,6 @@
 ### macOS with MacPorts
 
-For macOS with [MacPorts](https://www.macports.org/) installed, you can install the dependencies with::
+For macOS with [MacPorts](https://www.macports.org/) installed, you can install the dependencies with:
 
     # Install necessary dependencies
     sudo port install cmake curl netcdf
