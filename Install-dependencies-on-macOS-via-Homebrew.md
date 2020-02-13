@@ -1,5 +1,3 @@
-### macOS with Homebrew
-
 For macOS with [Homebrew](https://brew.sh/) installed, you can install the dependencies with:
 
     # Install necessary dependencies
