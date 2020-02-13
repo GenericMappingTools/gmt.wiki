@@ -5,7 +5,8 @@
 - [Fedora](https://github.com/GenericMappingTools/gmt/wiki/Install-dependencies-on-Fedora) 
 - [Arch Linux](https://github.com/GenericMappingTools/gmt/wiki/Install-dependencies-on-ArchLinux) 
 - [FreeBSD](https://github.com/GenericMappingTools/gmt/wiki/Install-dependencies-on-FreeBSD)
-- 
+- [macOS with Homebrew](https://github.com/GenericMappingTools/gmt/wiki/Install-dependencies-on-macOS-via-Homebrew)
+- [macOS with MacPorts](https://github.com/GenericMappingTools/gmt/wiki/Install-dependencies-on-macOS-via-MacPorts)
 
 ### Link for GMT4 releases
 
