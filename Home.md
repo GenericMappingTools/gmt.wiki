@@ -9,6 +9,10 @@
 - [macOS with MacPorts](https://github.com/GenericMappingTools/gmt/wiki/Install-dependencies-on-macOS-via-MacPorts)
 - [Windows via vcpkg](https://github.com/GenericMappingTools/gmt/wiki/Install-dependencies-on-Windows-via-vcpkg)
 
+### For package maintainers
+
+- [Instructions for packaging GMT](https://github.com/GenericMappingTools/gmt/wiki/Packaging-GMT)
+
 ### Link for GMT4 releases
 
 - [GMT 4.5.18](https://github.com/GenericMappingTools/gmt/wiki/GMT-4.5.18)
