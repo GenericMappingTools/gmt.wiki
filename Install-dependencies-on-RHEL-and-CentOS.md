@@ -2,7 +2,7 @@ For RHEL and CentOS, GMT's dependencies are available from Extra Packages for En
 You can add this repository by telling yum:
 
     sudo yum install epel-release
-    # For RHEL/CentOS 8, you need to enable the PowerTools repository, which is disabled by default 
+    # For RHEL/CentOS 8, you need to enable the PowerTools repository
     yum config-manager --set-enabled PowerTools
 
 You then can install the GMT dependencies with:
