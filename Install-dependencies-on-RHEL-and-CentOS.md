@@ -3,7 +3,7 @@ You can add this repository by telling yum:
 
     sudo yum install epel-release
     # For RHEL/CentOS 8, you also need to enable the PowerTools repository
-    yum config-manager --set-enabled PowerTools
+    sudo yum config-manager --set-enabled PowerTools
 
 You then can install the GMT dependencies with:
 
