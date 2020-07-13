@@ -1,6 +1,9 @@
 For Ubuntu and Debian, there are prepackaged development binaries available. Install the GMT dependencies with:
 
 ```
+# Update the package index
+sudo apt-get update
+
 # Install required dependencies
 sudo apt-get install build-essential cmake libcurl4-gnutls-dev libnetcdf-dev
 
