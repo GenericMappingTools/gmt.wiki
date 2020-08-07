@@ -1,6 +1,8 @@
 ### Install latest GMT on Linux distros
 
-
+- Fedora
+- RHEL/CentOS
+- Arch Linux
 
 ### Instructions to install GMT dependencies
 
