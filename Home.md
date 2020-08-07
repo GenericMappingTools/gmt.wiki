@@ -1,4 +1,4 @@
-### How to install GMT dependencies
+### Instructions to install GMT dependencies
 
 - [Ubuntu/Debian](https://github.com/GenericMappingTools/gmt/wiki/Install-dependencies-on-Ubuntu-and-Debian)
 - [RHEL/CentOS](https://github.com/GenericMappingTools/gmt/wiki/Install-dependencies-on-RHEL-and-CentOS)
