@@ -1,6 +1,6 @@
 ### Install latest GMT on Linux distros
 
-- Fedora
+- [Fedora](https://github.com/GenericMappingTools/gmt/wiki/Install-latest-GMT-on-Fedora)
 - RHEL/CentOS
 - Arch Linux
 
