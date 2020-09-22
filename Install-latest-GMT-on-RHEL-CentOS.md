@@ -7,26 +7,26 @@ For RHEL/CentOS, run:
 
 ```
 # install epel-release
-yum install epel-release
+sudo yum install epel-release
 
 # Enable the RPM repository
 ## RHEL/CentOS 8 only
-yum config-manager --set-enabled PowerTools
-yum install yum-plugin-copr
-yum copr enable genericmappingtools/gmt
+sudo yum config-manager --set-enabled PowerTools
+sudo yum install yum-plugin-copr
+sudo yum copr enable genericmappingtools/gmt
 
 ## RHEL/CentOS 7 only
-yum install yum-plugin-copr
-yum copr enable genericmappingtools/gmt
+sudo yum install yum-plugin-copr
+sudo yum copr enable genericmappingtools/gmt
 
 ## RHEL/CentOS 6 only
-wget https://copr.fedorainfracloud.org/coprs/genericmappingtools/gmt/repo/epel-6/genericmappingtools-gmt-epel-6.repo -O /etc/yum.repos.d/genericmappingtools-gmt-epel-6.repo
+sudo wget https://copr.fedorainfracloud.org/coprs/genericmappingtools/gmt/repo/epel-6/genericmappingtools-gmt-epel-6.repo -O /etc/yum.repos.d/genericmappingtools-gmt-epel-6.repo
 
 # Install GMT
-yum install gmt
+sudo yum install gmt
 
 # Update to the latest version if available
-yum update gmt
+sudo yum update gmt
 ```
 
 You may also install other optional dependencies for more capabilities within GMT:
