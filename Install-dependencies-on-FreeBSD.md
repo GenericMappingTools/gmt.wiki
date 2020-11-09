@@ -17,4 +17,4 @@ Install the gmt dependencies with:
     sudo pkg install graphics/GraphicsMagick
 
     # to build the documentation
-    sudo pkg install py36-sphinx
+    sudo pkg install py37-sphinx
