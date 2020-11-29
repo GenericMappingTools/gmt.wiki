@@ -15,3 +15,4 @@ For macOS with [MacPorts](https://www.macports.org/) installed, you can install 
 
     # to build the documentation
     sudo port install py38-sphinx
+    sudo port select --set sphinx py38-sphinx
