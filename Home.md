@@ -5,6 +5,7 @@ Here are some _non-official ways_ to install the latest GMT versions on Linx and
 - [Fedora](https://github.com/GenericMappingTools/gmt/wiki/Install-latest-GMT-on-Fedora)
 - [RHEL/CentOS](https://github.com/GenericMappingTools/gmt/wiki/Install-latest-GMT-on-RHEL-CentOS)
 - [Arch Linux](https://github.com/GenericMappingTools/gmt/wiki/Install-latest-GMT-on-ArchLinux)
+- [Windows with winget](https://github.com/GenericMappingTools/gmt/wiki/Install-GMT-on-Windows-via-winget)
 
 ### Instructions to install GMT dependencies
 
