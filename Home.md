@@ -20,6 +20,10 @@ _Following the instructions if you want to build GMT source codes._
 - [macOS with MacPorts](https://github.com/GenericMappingTools/gmt/wiki/Install-dependencies-on-macOS-via-MacPorts)
 - [Windows via vcpkg](https://github.com/GenericMappingTools/gmt/wiki/Install-dependencies-on-Windows-via-vcpkg)
 
+### Instructions for GMT+LaTeX integration
+
+- [Install LaTeX for GMT+LaTeX integration](https://github.com/GenericMappingTools/gmt/wiki/Install-LaTeX-for-GMT-LaTeX-Integration)
+
 ### For package maintainers
 
 - [Instructions for packaging GMT](https://github.com/GenericMappingTools/gmt/wiki/Packaging-GMT)
