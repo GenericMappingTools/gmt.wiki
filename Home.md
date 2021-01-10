@@ -16,6 +16,7 @@ _Following the instructions if you want to build GMT source codes._
 - [Fedora](https://github.com/GenericMappingTools/gmt/wiki/Install-dependencies-on-Fedora) 
 - [Arch Linux](https://github.com/GenericMappingTools/gmt/wiki/Install-dependencies-on-ArchLinux) 
 - [FreeBSD](https://github.com/GenericMappingTools/gmt/wiki/Install-dependencies-on-FreeBSD)
+- [OpenBSD](https://github.com/GenericMappingTools/gmt/wiki/Install-dependencies-on-OpenBSD)
 - [macOS with Homebrew](https://github.com/GenericMappingTools/gmt/wiki/Install-dependencies-on-macOS-via-Homebrew)
 - [macOS with MacPorts](https://github.com/GenericMappingTools/gmt/wiki/Install-dependencies-on-macOS-via-MacPorts)
 - [Windows via vcpkg](https://github.com/GenericMappingTools/gmt/wiki/Install-dependencies-on-Windows-via-vcpkg)
