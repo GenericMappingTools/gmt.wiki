@@ -1,6 +1,6 @@
 ### Non-official ways to install latest GMT
 
-Here are some _non-official ways_ to install the latest GMT versions on Linx and Windows.
+Here are some _non-official ways_ to install the latest GMT versions on Linux and Windows.
 
 - [Fedora](https://github.com/GenericMappingTools/gmt/wiki/Install-latest-GMT-on-Fedora)
 - [RHEL/CentOS](https://github.com/GenericMappingTools/gmt/wiki/Install-latest-GMT-on-RHEL-CentOS)
