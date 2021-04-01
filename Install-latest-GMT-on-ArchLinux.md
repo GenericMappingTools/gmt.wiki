@@ -24,6 +24,6 @@ building and manually `make install` in ArchLinux.
     # use makepkg to build packages and use pacman to install
     cd gmt
     makepkg -sc
-    sudo pacman -U *.pkg.tar.xz
+    sudo pacman -U *.pkg.tar.zst
 
 **Note**: Binary packages of gmt are still not available in [ArchlinuxCN repo](https://www.archlinuxcn.org/archlinux-cn-repo-and-mirror) yet.
