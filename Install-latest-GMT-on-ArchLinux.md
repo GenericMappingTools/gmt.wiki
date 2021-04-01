@@ -26,4 +26,7 @@ building and manually `make install` in ArchLinux.
     makepkg -sc
     sudo pacman -U *.pkg.tar.zst
 
-**Note**: Binary packages of gmt are still not available in [ArchlinuxCN repo](https://www.archlinuxcn.org/archlinux-cn-repo-and-mirror) yet.
+**Note**: 
+
+1. Binary packages of gmt are still not available in [ArchlinuxCN repo](https://www.archlinuxcn.org/archlinux-cn-repo-and-mirror) yet.
+2. It's suggest to make package in a clean user account without special environment variable or custom package (e.g. Anaconda Python 3) installed, if you want to make sure this thing, you may consider [Building in a clean chroot](https://wiki.archlinux.org/index.php/DeveloperWiki:Building_in_a_clean_chroot).
