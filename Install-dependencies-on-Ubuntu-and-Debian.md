@@ -20,5 +20,5 @@ sudo apt-get install xdg-utils
 sudo apt-get install graphicsmagick
 
 # to build the documentation
-sudo apt-get install python-sphinx
+sudo apt-get install python3-sphinx
 ```
