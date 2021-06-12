@@ -10,7 +10,7 @@ To install the latest GMT on **RHEL/CentOS 7 & 8** , run:
 sudo yum install epel-release
 
 # RHEL/CentOS 8 users need to enable PowerTools repository first
-sudo yum config-manager --set-enabled PowerTools
+sudo yum config-manager --set-enabled powertools
 
 # Enable the RPM repository
 sudo yum install yum-plugin-copr
