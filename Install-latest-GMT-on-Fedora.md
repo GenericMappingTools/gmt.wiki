@@ -9,20 +9,20 @@ Fedora users can add the GMT official RPM repository and install gmt by:
 
 ```
 # enable the RPM repository
-dnf copr enable genericmappingtools/gmt
+sudo dnf copr enable genericmappingtools/gmt
 
 # Install the latest GMT provided by the RPM repository
-dnf install gmt
+sudo dnf install gmt
 
 # Update to the latest version if available
-dnf update gmt
+sudo dnf update gmt
 ```
 
 You may also install other optional dependencies for more capabilities within GMT:
 
 ```
-dnf install https://download1.rpmfusion.org/free/fedora/rpmfusion-free-release-`rpm -E %fedora`.noarch.rpm
-dnf install GraphicsMagick ffmpeg gdal
+sudo dnf install https://download1.rpmfusion.org/free/fedora/rpmfusion-free-release-`rpm -E %fedora`.noarch.rpm
+sudo dnf install GraphicsMagick ffmpeg gdal
 ```
 
 **Note**:
