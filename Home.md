@@ -19,6 +19,7 @@ _Following the instructions if you want to build GMT source codes._
 - [macOS with Homebrew](Install-dependencies-on-macOS-via-Homebrew)
 - [macOS with MacPorts](Install-dependencies-on-macOS-via-MacPorts)
 - [Windows via vcpkg](Install-dependencies-on-Windows-via-vcpkg)
+- [Gentoo](Install-dependencies-on-Gentoo)
 
 ### Instructions for GMT+LaTeX integration
 
