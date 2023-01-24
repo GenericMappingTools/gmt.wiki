@@ -1,3 +1,4 @@
+Tested 24.01.2023.
 Install the GMT dependencies with:
 
 ```
