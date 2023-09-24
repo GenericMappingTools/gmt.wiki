@@ -5,7 +5,7 @@ Install the gmt dependencies with:
     sudo pkg install shells/bash devel/cmake ftp/curl science/netcdf
 
     # install optional dependencies
-    sudo pkg install graphics/gdal devel/pcre math/fftw3-float math/lapack math/openblas print/ghostscript9-agpl-base
+    sudo pkg install ninja graphics/gdal devel/pcre math/fftw3-float math/lapack math/openblas print/ghostscript9-agpl-base
 
     # to enable movie-making
     sudo pkg install graphics/GraphicsMagick multimedia/ffmpeg
