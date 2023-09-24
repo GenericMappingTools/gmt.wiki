@@ -1,4 +1,4 @@
-For some software, e.g. CMake, Ghostscript, GraphicsMagick and FFmpeg,
+For some software, e.g. CMake, Ninja, Ghostscript, GraphicsMagick and FFmpeg,
 you can download binary installers to install them.
 If there is an option to add it to the system PATH, remember to tick it.
 
