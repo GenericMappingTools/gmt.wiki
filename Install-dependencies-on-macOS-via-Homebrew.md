@@ -4,7 +4,7 @@ For macOS with [Homebrew](https://brew.sh/) installed, you can install the depen
     brew install cmake curl netcdf
 
     # Install optional dependencies
-    brew install gdal pcre2 fftw glib ghostscript
+    brew install ninja gdal pcre2 fftw glib ghostscript
 
     # to enable movie-making
     brew install graphicsmagick ffmpeg
