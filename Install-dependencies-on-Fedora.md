@@ -5,7 +5,7 @@ Install the GMT dependencies with:
     sudo dnf install cmake libcurl-devel netcdf-devel gdal-devel 
 
     # Install optional dependencies
-    sudo dnf install ninja gdal pcre-devel fftw3-devel lapack-devel openblas-devel glib2-devel ghostscript
+    sudo dnf install ninja-build gdal pcre-devel fftw3-devel lapack-devel openblas-devel glib2-devel ghostscript
 
     # to enable movie-making
     # ffmpeg is provided by [rmpfusion](https://rpmfusion.org/)
