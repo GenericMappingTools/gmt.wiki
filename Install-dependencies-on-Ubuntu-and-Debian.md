@@ -8,7 +8,7 @@ sudo apt-get update
 sudo apt-get install build-essential cmake libcurl4-gnutls-dev libnetcdf-dev libgdal-dev 
 
 # Install optional dependencies
-sudo apt-get install gdal-bin libfftw3-dev libpcre3-dev liblapack-dev libblas-dev libglib2.0-dev ghostscript
+sudo apt-get install ninja gdal-bin libfftw3-dev libpcre3-dev liblapack-dev libblas-dev libglib2.0-dev ghostscript
 
 # to enable movie-making
 sudo apt-get install graphicsmagick ffmpeg
