@@ -12,7 +12,7 @@ You then can install the GMT dependencies with:
     sudo yum install cmake libcurl-devel netcdf-devel gdal-devel
 
     # Install optional dependencies
-    sudo yum install gdal pcre-devel fftw3-devel lapack-devel openblas-devel glib2-devel ghostscript
+    sudo yum install ninja gdal pcre-devel fftw3-devel lapack-devel openblas-devel glib2-devel ghostscript
 
     # to enable movie-making
     # ffmpeg is provided by [rmpfusion](https://rpmfusion.org/)
