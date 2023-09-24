@@ -5,7 +5,7 @@ Install the gmt dependencies with:
     sudo pacman -S base-devel cmake libcurl-gnutls netcdf
 
     # install optional dependencies
-    sudo pacman -S gdal pcre fftw lapack openblas glib2 ghostscript
+    sudo pacman -S ninja gdal pcre fftw lapack openblas glib2 ghostscript
 
     # to enable movie-making
     sudo pacman -S graphicsmagick ffmpeg
